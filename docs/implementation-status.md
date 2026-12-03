@@ -1132,3 +1132,15 @@ genau einen Baustein auslösen (Audio wecken, Piepton, Gong Web Audio, Gong `<au
 abbrechen, Wake Lock), dazu Version, Musik-Einstellung, Audio-Sitzung und AudioContext-Zustand. Nur sichtbar bei
 `APP_ID.endsWith("-dev")`; die stabile App bleibt unverändert. Tests 364 (1 neu), Baseline unverändert.
 
+## Teil 72: Audio-Baustein mit der richtigen Kategorie; feinerer Ton-Test (03.12.2026)
+
+Auf Basis Teil 71 (Stand `4599cc5`). Betreiber: Schon Knopf 1 („Audio wecken“) hielt Spotify an.
+- Vermutete Ursache: iOS behält für einen Audio-Baustein (AudioContext) die Kategorie, unter der er entstanden ist. Entstand er
+  einmal unter „auto“ (z. B. bei „Unterbrechen“ während eines Timers), stoppt er die Musik auch später. Und jedes Neuschreiben
+  von `navigator.audioSession.type` stellt die iPhone-Sitzung neu ein.
+- `applyAudioMode` schreibt den Typ nur noch, wenn er sich ändert; ändert er sich, wird der alte Audio-Baustein geschlossen und
+  beim nächsten Ton neu unter der neuen Kategorie erzeugt (`newCtx`, merkt sich Kategorie und Zeitpunkt).
+- Ton-Test (nur Dev) feiner: 1 Einstellung „ambient“, 2 neuer Audio-Baustein, 3 Baustein starten, 4 stiller Ton, dann wie bisher
+  Piepton … Wake Lock (11 Knöpfe); Kopfzeile zeigt, unter welcher Kategorie der Baustein entstand.
+- Tests 364, Baseline unverändert.
+
