@@ -8231,9 +8231,9 @@ test("Ton-Test (03.12.2026): only in the development copy – every button does 
   const h = a.run("soundTestHtml()");
   assert.equal(h !== "", dev, "visible only in the development copy");
   if (dev) {
-    assert.equal((h.match(/data-sndtest=/g) || []).length, 8);
-    for (const k of ["wake", "beep", "bellwa", "bellel", "keep", "say", "cancel", "lock"]) a.run(`soundTest('${k}')`);
-    assert.match(a.run("soundTestHtml()"), /1 getippt[\s\S]*8 getippt/);
+    assert.equal((h.match(/data-sndtest=/g) || []).length, 11);
+    for (const k of ["type", "ctx", "resume", "wake", "beep", "bellwa", "bellel", "keep", "say", "cancel", "lock"]) a.run(`soundTest('${k}')`);
+    assert.match(a.run("soundTestHtml()"), /1 getippt[\s\S]*11 getippt/);
   }
 });
 
