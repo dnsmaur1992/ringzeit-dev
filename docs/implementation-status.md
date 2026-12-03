@@ -1123,3 +1123,12 @@ Timer, die Ansage kam also durch und die iPhone-Stimme hielt die Musik an. `quie
 Training (`ui.workout`) offen ist oder der freie Timer offen ist, nicht nur während ein Timer läuft. Atem- und Mobility-
 Anleitungen und der Stimmen-Test sprechen weiter. Tests 363 (1 erweitert), Baseline unverändert.
 
+## Teil 71: Ton-Test in Ringzeit Dev (03.12.2026)
+
+Auf Basis Teil 70 (Stand `b4ca756`). Betreiber-Test: Spotify hält auch mit „Weiterspielen, nur Glocke“ beim Rundenstart an.
+Ein Fortsetzen der fremden Musik ist aus einer Web-App nicht möglich (kein Zugriff auf andere Apps; die Media-Session steuert
+nur eigene Medien). Zur Eingrenzung auf dem echten iPhone: Profil → App & Daten → „Ton-Test (nur Dev)“ mit acht Knöpfen, die je
+genau einen Baustein auslösen (Audio wecken, Piepton, Gong Web Audio, Gong `<audio>`, unhörbarer Dauerton, Ansage, Ansage
+abbrechen, Wake Lock), dazu Version, Musik-Einstellung, Audio-Sitzung und AudioContext-Zustand. Nur sichtbar bei
+`APP_ID.endsWith("-dev")`; die stabile App bleibt unverändert. Tests 364 (1 neu), Baseline unverändert.
+

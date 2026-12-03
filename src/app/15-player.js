@@ -1415,6 +1415,7 @@
         )
         .join("")}</div><span class="sub">${t("music").hint}</span></div></div>`;
     app = mycHtml() + app;
+    app += soundTestHtml(); // Ton-Test, nur Entwicklungskopie (03.12.2026)
     app += updPanelHtml(); // update on request (21.11.2026)
     app += undoPanelHtml(); // back to the data before the last loaded backup (25.11.2026)
     app += rwPanelHtml(); // Abgleich mit Ringwaage (01.12.2026)

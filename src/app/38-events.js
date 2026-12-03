@@ -172,6 +172,10 @@
       render();
       return toast(on ? t("fast").on : t("fast").off);
     }
+    if (ds.sndtest) {
+      soundTest(ds.sndtest);
+      return render();
+    }
     if (ds.mix) {
       S.profile.mixMusic = ds.mix === "2" ? 2 : ds.mix === "1";
       applyAudioMode();

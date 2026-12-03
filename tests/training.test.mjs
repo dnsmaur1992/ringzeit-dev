@@ -8224,3 +8224,16 @@ test("Musik (03.12.2026): „Weiterspielen“ – the bell comes from Web Audio,
     assert.equal(c.data.profile.mixMusic, w, String(v));
   }
 });
+
+test("Ton-Test (03.12.2026): only in the development copy – every button does exactly one thing, nothing breaks", () => {
+  const a = app();
+  const dev = a.run("APP_ID.endsWith('-dev')");
+  const h = a.run("soundTestHtml()");
+  assert.equal(h !== "", dev, "visible only in the development copy");
+  if (dev) {
+    assert.equal((h.match(/data-sndtest=/g) || []).length, 8);
+    for (const k of ["wake", "beep", "bellwa", "bellel", "keep", "say", "cancel", "lock"]) a.run(`soundTest('${k}')`);
+    assert.match(a.run("soundTestHtml()"), /1 getippt[\s\S]*8 getippt/);
+  }
+});
+
