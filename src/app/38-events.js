@@ -177,7 +177,7 @@
       return render();
     }
     if (ds.mix) {
-      S.profile.mixMusic = ds.mix === "2" ? 2 : ds.mix === "1";
+      S.profile.mixMusic = ds.mix === "1"; // „Musik hat Vorrang“ (Teil 73)
       applyAudioMode();
       store.save();
       return render();

@@ -14,6 +14,7 @@
     return c;
   }
   function beep(f = 880, d = 0.18, n = 1) {
+    if (silentNow()) return;
     withAudio(() => beepNow(f, d, n));
   }
   function beepNow(f, d, n) {
@@ -35,7 +36,8 @@
   }
   /* iOS only allows sound that was first started from a tap: unlock audio and speech on the first touch */
   function unlockAudio() {
-    if (!mixing()) unlockBells();
+    if (silentNow()) return; // „Musik hat Vorrang“: not even the audio graph may be made – it alone stops the music
+    unlockBells();
     try {
       actx = actx || newCtx();
       if (actx.state === "suspended") actx.resume();
@@ -54,7 +56,7 @@
     primeU = null;
   function primeSpeech() {
     try {
-      if (speechPrimed || !voiceOn() || quietCalls() || Date.now() - primeAt < 1500) return;
+      if (speechPrimed || !voiceOn() || Date.now() - primeAt < 1500) return;
       if (speechSynthesis.speaking || speechSynthesis.pending) return;
       primeAt = Date.now();
       const u = makeUtterance(".");
@@ -216,7 +218,8 @@
     } catch (e) {}
   }
   function bell(n = 1) {
-    const el = !mixing() && bellEls && bellEls[n > 1 ? 3 : 1];
+    if (silentNow()) return;
+    const el = bellEls && bellEls[n > 1 ? 3 : 1];
     if (el && el._ok) {
       try {
         el.muted = false;
@@ -325,7 +328,7 @@
     timerSpeechJobs.forEach((job) => clearTimeout(job));
     timerSpeechJobs.clear();
     try {
-      if (canSpeak() && !primeU) speechSynthesis.cancel();
+      if (canSpeak() && !primeU && !silentNow()) speechSynthesis.cancel();
     } catch (e) {}
   }
   function queueTimerSpeech(text, delay, valid, rate = 0.95) {
@@ -449,8 +452,8 @@
     clearTimeout(audioIdle);
     audioIdle = null;
     applyAudioMode();
-    audioKeep(needsAudioKeep());
-    if (!mixing()) unlockBells();
+    audioKeep(needsAudioKeep() && !silentNow());
+    if (!silentNow()) unlockBells();
     scheduleAudioSleep();
     if (wake || wakeRequest || !timerVisible()) return wakeRequest;
     const epoch = wakeEpoch;
@@ -507,18 +510,22 @@
     }
     scheduleTimers();
   });
-  /* Music while training (iPhone): "pause" = bell and voice interrupt the music (default, works on silent mode);
-       "mix" = music keeps playing and the bell sounds on top (needs the ring/silent switch on ring);
-       mixMusic 2 (03.12.2026) = music keeps playing, bell only – no calls while a round timer runs */
+  /* Music while training (iPhone). false = "Unterbrechen": bell and calls sound, the music stops (default).
+       true = "Musik hat Vorrang" (03.12.2026, Teil 73): Ringzeit stays silent in the training and shows every change big.
+     Why silent: the operator's device test (iPhone, home-screen app, Spotify) showed that EVERY sound of a web app stops
+     the music – merely creating the audio graph, an <audio> file, the system voice – whatever the audio session says
+     ("ambient" is ignored), and a web app can't restart the music. Older backups: true and 2 both mean this mode. */
   const audioSessionOk = () => typeof navigator !== "undefined" && "audioSession" in navigator;
-  /* (03.12.2026, Betreiber: the music stopped at the bell and the calls despite "Weiterspielen") – while mixing, the bell
-     is drawn by Web Audio only: an <audio> element claims the iPhone's playback and pauses the music. Spoken calls go
-     through the system voice, which iOS always ducks (WebKit bug 278598) – "Weiterspielen ohne Ansagen" keeps them out. */
-  const mixing = () => audioSessionOk() && !!S.profile.mixMusic;
+  const musicFirst = () => audioSessionOk() && !!S.profile.mixMusic;
   const roundTimerRunning = () => !!ui.timer?.running || freeRunning() || !!ui.exerciseTimer?.running;
-  // (03.12.2026, 2nd test: the music still stopped when a round began – the guided training speaks "Nächste Übung …"
-  // between the steps, while no timer runs; so the whole guided training and the open free timer count)
-  const quietCalls = () => audioSessionOk() && S.profile.mixMusic === 2 && (roundTimerRunning() || !!ui.workout || !!ui.ft);
+  // the training: a round or exercise timer, the guided training (also between its steps) and the open free timer;
+  // breathing and mobility keep their sound – they are started on their own and live from the voice
+  const silentNow = () =>
+    musicFirst() && (roundTimerRunning() || !!ui.workout || !!ui.ft) && !relaxRunning() && !mobRunning();
+  // the voice button makes no sense while the training stays silent
+  const voiceBtnOk = () => canSpeak() && !musicFirst();
+  // silent: the change is shown instead of sounded – also outside the focus view, the screen must be on
+  const silentFx = (k, txt) => silentNow() && timerVisible() && timerFx(k, txt);
   // idle (nothing running): "ambient" – the app never interrupts other audio; while a timer runs the chosen mode
   // (03.12.2026: written only when it changes – every write reconfigures the iPhone's session; a changed category gets a
   // new audio graph, the old one would keep the old category)
