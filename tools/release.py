@@ -12,7 +12,7 @@ Nothing is uploaded; the stable repo is changed only by the operator (docs/relea
 import os, re, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP = {".git", "node_modules", "build", "pwa"}
+SKIP = {".git", "node_modules", "build", "pwa", "labor"}  # labor/: test pages of the dev copy only (04.12.2026)
 # files of the dev repo that do not belong into the stable repo
 DROP = ["tests/isolation.e2e.mjs", "tools/release.py", "tools/release-qr.svg",
         # test guides with upload hints for one repo – each repo keeps its own (docs/release.md)

@@ -1247,3 +1247,13 @@ dass die Ziele erreicht werden → Mobility-Einheit plus Kurzform in jeder Kick-
 - Baseline neu geschrieben, begründet: Nur die Leichtkontakt-Profile ändern sich – Mobility zu Hause (neue Abfolge), Technik
   Halle/zu Hause und Sparring Halle (Beinpendel im Aufwärmen, Bein-Dehnungen im Cool-down). Alle anderen Profile gleich.
 - Tests 367 (1 neu, 3 angepasst: Katalog 126 Einträge, Bänder in Mobility, Kickboxen-Mobility nach Disziplin).
+
+## Teil 78: Audio-Labor (nur Dev, 04.12.2026)
+
+Auf Basis Teil 77 (Stand Dev `df67db6`). Eigenständige Testseite `labor/audio-labor.html` (vom Betreiber geliefert, Prototyp eines
+anderen Modells): prüft, ob eine **vorab aufgenommene Ansage** (4 s, MP3 in der Seite eingebettet) über Web Audio
+(`decodeAudioData`, `AudioBufferSourceNode`, Sitzung „ambient“, kein `<audio>`, keine Systemstimme) über Spotify klingt, ohne die
+Musik anzuhalten. Knöpfe: 1 Kontrollton, 2 Sprachpuffer, 3 Ton – Sprache – Ton. Kein Netzzugriff, keine Speicherung.
+- Erreichbar unter https://dnsmaur1992.github.io/ringzeit-dev/labor/audio-labor.html (der Service Worker lädt fremde Seiten zuerst
+  aus dem Netz). Ringzeit selbst ist unverändert.
+- `tools/release.py` nimmt den Ordner `labor/` nicht in die stabile App mit.
