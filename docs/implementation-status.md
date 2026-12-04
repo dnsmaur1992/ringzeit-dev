@@ -1257,3 +1257,12 @@ Musik anzuhalten. Knöpfe: 1 Kontrollton, 2 Sprachpuffer, 3 Ton – Sprache – 
 - Erreichbar unter https://dnsmaur1992.github.io/ringzeit-dev/labor/audio-labor.html (der Service Worker lädt fremde Seiten zuerst
   aus dem Netz). Ringzeit selbst ist unverändert.
 - `tools/release.py` nimmt den Ordner `labor/` nicht in die stabile App mit.
+
+## Teil 79: 3 · 2 · 1 auch in der geführten Mobility (04.12.2026)
+
+Auf Basis Teil 78 (Stand Dev `3d579b6`, Prod `67205ae`). Betreiber: Bei der Mobility fehlte das „Pulsieren“ (die großen Zahlen
+3 · 2 · 1). Die geführte Mobility (Winter Arc / „Mobility starten“, `arcMobTick`) hat einen eigenen Takt und war in Teil 76 nicht
+erfasst. Jetzt: 3 · 2 · 1 vor dem Start der ersten Übung und vor jedem Wechsel eines Abschnitts länger als 5 s (Seite 1/2,
+Halten …), jede Zahl einmal (`countFx`). Bei „Musik hat Vorrang“ bleibt die Stimme in der Mobility wie bisher an (sie wird
+dort gezielt gestartet).
+- Tests 368 (1 neu), Baseline unverändert.
