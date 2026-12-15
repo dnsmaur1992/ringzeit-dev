@@ -65,7 +65,9 @@ const state = (page) =>
     keys: Object.keys(localStorage).sort(),
     stable: localStorage.getItem("ringzeit.v1"),
     dev: localStorage.getItem("ringzeit-dev.v1"),
-    caches: (await caches.keys()).sort(),
+    // Teil 111: the voice packs have their own cache (<prefix>voice-<hash>) that survives app updates – kept apart here
+    caches: (await caches.keys()).filter((k) => !k.includes("-voice-")).sort(),
+    voice: (await caches.keys()).filter((k) => k.includes("-voice-")).sort(),
     sws: (await navigator.serviceWorker.getRegistrations()).map((r) => new URL(r.scope).pathname).sort(),
   }));
 const year = (json) => JSON.parse(json).profile.birthYear;
@@ -163,14 +165,17 @@ try {
   assert.deepEqual(s.sws, ["/ringzeit-dev/", "/ringzeit/"]);
   ok("dev reset clears only dev data; stable data, cache and service worker remain");
 
-  // 5. dev update: new service worker deletes only the old dev cache
+  // 5. dev update: new service worker deletes only the old dev cache – the voice cache stays (Teil 111)
+  const voiceBefore = (await state(dv)).voice;
   const devNew = bumpSw(DEV);
   await updateSw(dv, devNew);
   await until(dv, async (old) => !(await caches.keys()).includes(old), `ringzeit-dev-${devVer}`);
   s = await state(dv);
   assert.deepEqual(s.caches, [`ringzeit-${stableVer}`, `ringzeit-dev-${devNew}`]);
   assert.equal(s.stable, stableJson);
-  ok("dev update removes only the old ringzeit-dev cache");
+  for (const v of voiceBefore) assert.ok(s.voice.includes(v), `voice cache ${v} kept`);
+  assert.ok(s.voice.every((k) => /^ringzeit-(dev-)?voice-[0-9a-f]{10}$/.test(k)), s.voice.join());
+  ok(`dev update removes only the old ringzeit-dev cache; the voice packs stay (${voiceBefore.join(", ") || "none loaded"})`);
 
   // 6. dev works offline from its own cache
   await ctx.setOffline(true);
