@@ -3078,10 +3078,11 @@
          strength → finisher → isometric holds. No plyo part in the fitness gym (E60), in deload, taper or recovery, with
          physical work or when the limits rule the jumps out; children and teens keep Federn & Antritt as before. */
       const adultS = !low && !young() && !(bk === "pow" && bi.st > 0 && !load.deload) && !((taper || prep) && !/weights|kb|bb/.test(eq.join(",")) && !studio),
-        // the time: activation 3 min (from 30 min main part), plyo 4 min per exercise (two from 45, one from 25), holds 3–4 min;
+        // the time: activation 3 min (from 30 min main part), plyo 4 min per exercise (two from 55, one from 25), holds 3–4 min;
         // the finisher keeps its minutes („nicht ersetzen, nur ergänzen“) – the new parts come out of the strength part, whose
         // number of exercises follows its minutes (about 5 min each)
-        plyoMax = adultS && !studio && !load.deload && !soft && work !== "phys" ? plyoMaxPick(loc, eq).slice(0, rest >= 45 ? 2 : rest >= 25 ? 1 : 0) : [],
+        // (Teil 122, Betreiber 16.12.2026: „überall umsetzen“) the fitness gym too – the jumps with bodyweight, the weights after
+        plyoMax = adultS && !load.deload && !soft && work !== "phys" ? plyoMaxPick(loc, eq).slice(0, rest >= 55 ? 2 : rest >= 25 ? 1 : 0) : [],
         plyo = !adultS && !low && !studio && !load.deload && ageGroup() !== "kids" && Math.random() < 0.5 ? plyoPick(2, loc, eq, used, "pow") : [],
         actMin = adultS && rest >= 30 ? 3 : 0,
         isoMin = adultS ? (rest >= 30 ? 4 : 3) : 0,

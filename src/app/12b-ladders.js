@@ -98,7 +98,16 @@
     "str.half_pistol_squats": "pow.jump_squat_180",
   };
   // strength exercises outside the ladders with the same pattern
-  const PLYO_OF = { "str.lunges": "plyoLeg", "str.goblet_squats": "plyoLeg", "str.barbell_back_squat": "plyoLeg", "str.bench_press": "plyoPush", "str.dumbbell_press": "plyoPush" };
+  // (Teil 122) with weights and machines too: the plyo form stays bodyweight – the weight comes after the jumps
+  const PLYO_OF = {
+    "str.lunges": "plyoLeg",
+    "str.goblet_squats": "plyoLeg",
+    "str.barbell_back_squat": "plyoLeg",
+    "str.leg_press": "plyoLeg",
+    "str.bench_press": "plyoPush",
+    "str.dumbbell_press": "plyoPush",
+    "str.chest_press_machine": "plyoPush",
+  };
   PLYO_PAIR["str.lunges"] = "pow.split_jumps";
   function plyoFor(key, loc, eq, ds, used) {
     const k = LADDER_OF.get(key),

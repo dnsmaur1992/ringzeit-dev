@@ -2251,3 +2251,21 @@ wie möglich mit richtiger Technik“.
 - **Baseline geändert:** alle Kraft-Einheiten der Erwachsenen (Aufbau wie oben), dazu 3 Technik-/Pratzen-Einheiten mit
   der gepaarten ⚡-Zeile vor Ausfallschritten. Die Kurz-Einheiten sind unverändert.
 - Sprachpakete: 70 neue Sätze (Namen der neuen Übungen, Plyo-Dosis); alle bisherigen Clips unverändert.
+
+## Teil 122: Der neue Aufbau der Kraft-Einheit auch im Fitnessstudio (16.12.2026)
+
+Betreiber 16.12.2026: „Das mit der Krafteinheit soll überall sein, nicht nur in der Halle … vielleicht wäre es sinnvoller,
+im Fitnessstudio bzw. bei der Nutzung von Langhantel das daran anzupassen? Oder ist es mit Körpergewicht besser und erst
+danach die Geräte?“
+
+- Halle, Zuhause/Garage und Draußen hatten den Aufbau schon seit Teil 121; jetzt hat auch das **Fitnessstudio** den
+  Plyo-Teil (die frühere Regel E60 „kein Sprungblock im Studio“ gilt weiter für die „Federn & Antritt“-Drills).
+- **Fachlich:** Plyo bleibt Körpergewicht und kommt vor den Gewichten – springen mit Zusatzlast bringt kaum mehr und
+  belastet Knie und Rücken bei der Landung deutlich stärker; die schwere Übung danach profitiert von der Aktivierung.
+  Gepaart wird mit der Geräteübung: Langhantel-Kniebeuge, Beinpresse und Goblet Squat → Sprungkniebeugen bzw. die Stufe
+  der Sprung-Leiter; Bankdrücken, Kurzhantel-Drücken und Brustpresse → die Klatsch-Form der Stufe.
+- **Zeit:** zwei Plyo-Übungen erst ab 55 min Hauptteil (vorher 45), sonst eine – so bleiben in einer 60- bzw.
+  75-min-Einheit vier Kraftübungen (im Studio inkl. Hüftstreckung: Beinbeuger, rumänisches Kreuzheben oder Hip Thrust).
+- Tests: Teil-121-Test prüft jetzt den Plyo-Teil im Studio (Körpergewicht, direkt vor der Kraft) und die Paarung mit
+  Langhantel und Bankdrücken; im Studio-Test (18.11.) nur ein Kommentar. Tests 414. **Baseline geändert:** die
+  Kraft-Einheiten im Studio (Plyo-Teil) und in der Halle (eine statt zwei Plyo-Übungen, eine Kraftübung mehr).

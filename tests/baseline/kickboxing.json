@@ -2576,15 +2576,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
@@ -2592,7 +2588,7 @@
        },
        {
         "key": "str",
-        "min": 20,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -2875,10 +2871,6 @@
        {
         "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
-       },
-       {
-        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
-        "timer": null
        }
       ],
       [
@@ -3065,8 +3057,25 @@
         "fitnessLevel": 0
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 8,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         },
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 0
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -3329,6 +3338,16 @@
          "choices": [],
          "perSet": 120
         }
+       }
+      ],
+      [
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
+       },
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
        }
       ],
       [
@@ -9797,15 +9816,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
@@ -9813,7 +9828,7 @@
        },
        {
         "key": "str",
-        "min": 20,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -10096,10 +10111,6 @@
        {
         "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
-       },
-       {
-        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
-        "timer": null
        }
       ],
       [
@@ -10287,8 +10298,25 @@
         "fitnessLevel": 1
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 8,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         },
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 1
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -10355,24 +10383,6 @@
            "lo": 8,
            "hi": 12,
            "eq": "bb,studio",
-           "r": 8,
-           "kg": null,
-           "timed": false,
-           "reason": "initial",
-           "baseR": 8
-          }
-         },
-         {
-          "kind": "ex",
-          "id": 30,
-          "pre": "pow.explosive_push_ups",
-          "target": {
-           "kind": "lc:1:S:regular:studio:studio:8-12:3:r",
-           "cycle": "base:2026-11-02",
-           "n": 3,
-           "lo": 8,
-           "hi": 12,
-           "eq": "studio",
            "r": 8,
            "kg": null,
            "timed": false,
@@ -10573,9 +10583,15 @@
       ],
       [
        {
-        "dose": "3 × 8–12 Wdh.",
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
        },
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
+       }
+      ],
+      [
        {
         "dose": "3 × 8–12 Wdh.",
         "timer": null
@@ -23685,15 +23701,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
@@ -23701,7 +23713,7 @@
        },
        {
         "key": "str",
-        "min": 20,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -23928,10 +23940,6 @@
        {
         "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
-       },
-       {
-        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
-        "timer": null
        }
       ],
       [
@@ -24114,8 +24122,25 @@
         "fitnessLevel": 2
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 8,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         },
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 2
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -24136,11 +24161,6 @@
           "kind": "ex",
           "id": 29,
           "basic": true
-         },
-         {
-          "kind": "ex",
-          "id": 30,
-          "pre": "pow.explosive_push_ups"
          }
         ],
         "sets": "3× 3–5 explosiv",
@@ -24329,9 +24349,15 @@
       ],
       [
        {
-        "dose": "3 × 3–5 Wdh.",
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
        },
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
+       }
+      ],
+      [
        {
         "dose": "3 × 3–5 Wdh.",
         "timer": null
@@ -31485,8 +31511,21 @@
         "fitnessLevel": 2
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 4,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 2
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 28,
         "items": [
          {
           "kind": "ex",
@@ -31766,6 +31805,12 @@
          "choices": [],
          "perSet": 120
         }
+       }
+      ],
+      [
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
        }
       ],
       [
@@ -44010,15 +44055,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× as many clean reps as possible – stop as soon as height, speed or landing drop · 60–90 s rest",
@@ -44026,7 +44067,7 @@
        },
        {
         "key": "str",
-        "min": 20,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -44310,10 +44351,6 @@
        {
         "dose": "3 × as many clean reps as possible · stop as soon as height, speed or landing drop · 60–90 s rest",
         "timer": null
-       },
-       {
-        "dose": "3 × as many clean reps as possible · stop as soon as height, speed or landing drop · 60–90 s rest",
-        "timer": null
        }
       ],
       [
@@ -44505,8 +44542,25 @@
         "fitnessLevel": 1
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 8,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         },
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× as many clean reps as possible – stop as soon as height, speed or landing drop · 60–90 s rest",
+        "fitnessLevel": 1
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -44573,24 +44627,6 @@
            "lo": 8,
            "hi": 12,
            "eq": "bb,studio",
-           "r": 8,
-           "kg": null,
-           "timed": false,
-           "reason": "initial",
-           "baseR": 8
-          }
-         },
-         {
-          "kind": "ex",
-          "id": 30,
-          "pre": "pow.explosive_push_ups",
-          "target": {
-           "kind": "kl:1:S:regular:studio:studio:8-12:3:r",
-           "cycle": "base:2026-11-02",
-           "n": 3,
-           "lo": 8,
-           "hi": 12,
-           "eq": "studio",
            "r": 8,
            "kg": null,
            "timed": false,
@@ -44792,9 +44828,15 @@
       ],
       [
        {
-        "dose": "3 × 8–12 reps",
+        "dose": "3 × as many clean reps as possible · stop as soon as height, speed or landing drop · 60–90 s rest",
         "timer": null
        },
+       {
+        "dose": "3 × as many clean reps as possible · stop as soon as height, speed or landing drop · 60–90 s rest",
+        "timer": null
+       }
+      ],
+      [
        {
         "dose": "3 × 8–12 reps",
         "timer": null
@@ -51108,15 +51150,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
@@ -51124,7 +51162,7 @@
        },
        {
         "key": "str",
-        "min": 16,
+        "min": 20,
         "items": [
          {
           "kind": "ex",
@@ -51166,6 +51204,23 @@
           "kind": "ex",
           "id": 45,
           "basic": true,
+          "target": {
+           "kind": "lc:1:S:regular:gym:bands:8-12:3:r",
+           "cycle": "block:mob:2026-10-19",
+           "n": 3,
+           "lo": 8,
+           "hi": 12,
+           "eq": "bands",
+           "r": 8,
+           "kg": null,
+           "timed": false,
+           "reason": "initial",
+           "baseR": 8
+          }
+         },
+         {
+          "kind": "ex",
+          "id": 150,
           "target": {
            "kind": "lc:1:S:regular:gym:bands:8-12:3:r",
            "cycle": "block:mob:2026-10-19",
@@ -51395,10 +51450,6 @@
        {
         "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
-       },
-       {
-        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
-        "timer": null
        }
       ],
       [
@@ -51412,6 +51463,10 @@
        },
        {
         "dose": "3 × 8–12 Wdh.",
+        "timer": null
+       },
+       {
+        "dose": "3 × 8–12 Wdh. pro Bein",
         "timer": null
        }
       ],
@@ -51575,8 +51630,21 @@
         "fitnessLevel": 1
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 4,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 1
+       },
+       {
         "key": "str",
-        "min": 29,
+        "min": 25,
         "items": [
          {
           "kind": "ex",
@@ -51653,7 +51721,6 @@
          {
           "kind": "ex",
           "id": 30,
-          "pre": "pow.explosive_push_ups",
           "target": {
            "kind": "lc:1:S:regular:studio:studio:8-12:3:r",
            "cycle": "block:mob:2026-10-19",
@@ -51867,6 +51934,12 @@
          "choices": [],
          "perSet": 120
         }
+       }
+      ],
+      [
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
        }
       ],
       [
@@ -58789,8 +58862,21 @@
         "fitnessLevel": 1
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 4,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 1
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 28,
         "items": [
          {
           "kind": "ex",
@@ -59069,6 +59155,12 @@
          "choices": [],
          "perSet": 120
         }
+       }
+      ],
+      [
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
        }
       ],
       [
@@ -70399,15 +70491,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
@@ -70415,7 +70503,7 @@
        },
        {
         "key": "str",
-        "min": 20,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -70700,10 +70788,6 @@
        {
         "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
-       },
-       {
-        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
-        "timer": null
        }
       ],
       [
@@ -70895,8 +70979,25 @@
         "fitnessLevel": 2
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 8,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         },
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 2
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -70963,24 +71064,6 @@
            "lo": 5,
            "hi": 8,
            "eq": "bb,studio",
-           "r": 5,
-           "kg": null,
-           "timed": false,
-           "reason": "initial",
-           "baseR": 5
-          }
-         },
-         {
-          "kind": "ex",
-          "id": 30,
-          "pre": "pow.explosive_push_ups",
-          "target": {
-           "kind": "kl:2:S:regular:studio:studio:5-8:4:r",
-           "cycle": "base:2026-11-02",
-           "n": 4,
-           "lo": 5,
-           "hi": 8,
-           "eq": "studio",
            "r": 5,
            "kg": null,
            "timed": false,
@@ -71182,9 +71265,15 @@
       ],
       [
        {
-        "dose": "4 × 5–8 Wdh.",
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
        },
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
+       }
+      ],
+      [
        {
         "dose": "4 × 5–8 Wdh.",
         "timer": null
@@ -77608,15 +77697,11 @@
        {
         "key": "pow",
         "lbl": "plyoMax",
-        "min": 8,
+        "min": 4,
         "items": [
          {
           "kind": "ex",
           "id": 78
-         },
-         {
-          "kind": "ex",
-          "id": 82
          }
         ],
         "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
@@ -77624,7 +77709,7 @@
        },
        {
         "key": "str",
-        "min": 20,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -77851,10 +77936,6 @@
        {
         "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
-       },
-       {
-        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
-        "timer": null
        }
       ],
       [
@@ -78042,8 +78123,25 @@
         "fitnessLevel": 1
        },
        {
+        "key": "pow",
+        "lbl": "plyoMax",
+        "min": 8,
+        "items": [
+         {
+          "kind": "ex",
+          "id": 78
+         },
+         {
+          "kind": "ex",
+          "id": 82
+         }
+        ],
+        "sets": "3× so viele saubere Wdh. wie möglich – Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "fitnessLevel": 1
+       },
+       {
         "key": "str",
-        "min": 32,
+        "min": 24,
         "items": [
          {
           "kind": "ex",
@@ -78064,11 +78162,6 @@
           "kind": "ex",
           "id": 29,
           "basic": true
-         },
-         {
-          "kind": "ex",
-          "id": 30,
-          "pre": "pow.explosive_push_ups"
          }
         ],
         "sets": "3× 8–12",
@@ -78259,9 +78352,15 @@
       ],
       [
        {
-        "dose": "3 × 8–12 Wdh.",
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
         "timer": null
        },
+       {
+        "dose": "3 × so viele saubere Wdh. wie möglich · Schluss, sobald Höhe, Tempo oder Landung nachlassen · 60–90 s Pause",
+        "timer": null
+       }
+      ],
+      [
        {
         "dose": "3 × 8–12 Wdh.",
         "timer": null

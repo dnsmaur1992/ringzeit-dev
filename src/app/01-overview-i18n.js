@@ -54,8 +54,8 @@
         sub: "Die Neuerungen der letzten Updates",
         h: "Was ist neu",
         pts: [
-          "<b>Neuer Aufbau der Kraft-Einheit:</b> Aufwärmen → kurze Aktivierung → Plyo-Teil mit so vielen sauberen Wiederholungen wie möglich → Kraftübungen → Ausdauer-Finisher wie bisher → Halteübungen zum Abschluss.",
-          "<b>Plyo passend zur Kraftübung:</b> vor Split Squats Ausfallschritt-Sprünge mit Beinwechsel, vor Liegestützen die Klatsch-Form deiner Stufe. Nicht für Kinder und Jugendliche, nicht in Entlastungswochen und nicht, wenn eine Einschränkung die Sprünge ausschließt.",
+          "<b>Neuer Aufbau der Kraft-Einheit</b> – an jedem Ort, auch im Fitnessstudio: Aufwärmen → kurze Aktivierung → Plyo-Teil mit so vielen sauberen Wiederholungen wie möglich → Kraftübungen → Ausdauer-Finisher wie bisher → Halteübungen zum Abschluss.",
+          "<b>Plyo passend zur Kraftübung, immer mit Körpergewicht:</b> vor Split Squats Ausfallschritt-Sprünge mit Beinwechsel, vor Kniebeugen mit der Langhantel oder der Beinpresse Sprungkniebeugen, vor Liegestützen und Bankdrücken die Klatsch-Form deiner Stufe. Nicht für Kinder und Jugendliche, nicht in Entlastungswochen und nicht, wenn eine Einschränkung die Sprünge ausschließt.",
         ],
         ok: "Verstanden",
       },
@@ -1774,8 +1774,8 @@
         sub: "The changes of the last updates",
         h: "What's new",
         pts: [
-          "<b>New order of the strength unit:</b> warm-up → short activation → plyo part with as many clean reps as possible → strength exercises → endurance finisher as before → holds to finish.",
-          "<b>Plyo that fits the strength exercise:</b> split jumps with a leg switch before split squats, the clap form of your step before push-ups. Not for children and teens, not in deload weeks and not when a limit rules the jumps out.",
+          "<b>New order of the strength unit</b> – everywhere, the fitness gym too: warm-up → short activation → plyo part with as many clean reps as possible → strength exercises → endurance finisher as before → holds to finish.",
+          "<b>Plyo that fits the strength exercise, always bodyweight:</b> split jumps with a leg switch before split squats, jump squats before barbell squats or the leg press, the clap form of your step before push-ups and the bench press. Not for children and teens, not in deload weeks and not when a limit rules the jumps out.",
         ],
         ok: "Got it",
       },

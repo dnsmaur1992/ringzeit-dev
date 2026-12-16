@@ -3279,6 +3279,7 @@ test("18.11.2026 fitness gym strength unit: cardio warm-up, machines per pattern
         const tag = `${sp} F${fb} #${i}`;
         assert.equal(s.loc, "studio", tag);
         assert.deepEqual(s.blocks.find((b) => b.key === "warm").items.map((x) => x.id), ["warm.cardio_machine", "warm.joint_mobility", "warm.dynamic_stretching"], tag);
+        // (Teil 122: no Federn & Antritt drills and no hardening; the bodyweight plyo part before the weights is wanted here too)
         assert.ok(!s.blocks.some((b) => ["plyo", "hard", "wrist"].includes(b.key)), tag + " " + s.blocks.map((b) => b.key));
         const ids = s.blocks.flatMap((b) => b.items.map((x) => x.id));
         for (const id of ids) assert.ok(a.run(`okEx(EX['${id}'],'studio',['weights','kb','bb','bar','studio'])`), `${tag}: ${id}`);
@@ -10181,12 +10182,22 @@ test("Teil 121 (16.12.2026): the strength unit – warm-up, activation, plyo par
     for (const b of s.blocks.filter((x) => x.lbl === "plyoMax")) for (const it of b.items) assert.equal(a.run(`LADDER_OF.get('${it.id}')`), "plyoPush");
   }
   a.run("S.profile.limits=[];");
-  // the fitness gym keeps its minutes for strength (no plyo part), physical work and deload weeks have none either
+  // (Teil 122, Betreiber: „überall umsetzen“) the fitness gym too: bodyweight jumps first, then the weights – paired with the
+  // barbell squat, the leg press, the bench press; physical work and deload weeks have no plyo part
+  let gymMax = 0;
   for (let i = 0; i < 6; i++) {
     const s = JSON.parse(a.run(`JSON.stringify(buildSession('2026-11-0${3 + (i % 5)}','S','studio',['weights','kb','bb','bar','studio'],{sport:'kickboxing',min:60}))`));
-    assert.ok(!s.blocks.some((b) => b.lbl === "plyoMax"));
+    const pm = s.blocks.find((b) => b.lbl === "plyoMax");
+    if (pm) {
+      gymMax++;
+      for (const it of pm.items) assert.ok(a.run(`EX['${it.id}'].eq===''`), it.id + ": bodyweight");
+      assert.equal(s.blocks[s.blocks.indexOf(pm) + 1].key, "str");
+    }
     assert.ok(s.blocks.some((b) => b.lbl === "iso"), "the holds close the unit in the fitness gym too");
   }
+  assert.ok(gymMax >= 5, "the fitness gym gets the plyo part");
+  assert.equal(a.run("plyoFor('str.barbell_back_squat','studio',['bb','studio'],'2026-11-04',new Set())"), "pow.jump_squats");
+  assert.ok(a.run("LADDERS.plyoPush.steps.includes(plyoFor('str.bench_press','studio',['bb','studio'],'2026-11-04',new Set()))"));
   a.run("S.profile.work='phys';");
   for (let i = 0; i < 6; i++) assert.ok(!JSON.parse(a.run(`JSON.stringify(buildSession('2026-11-0${3 + (i % 5)}','S','gym',[],{sport:'kickboxing',min:60}))`)).blocks.some((b) => b.lbl === "plyoMax"));
   a.run("delete S.profile.work;");
